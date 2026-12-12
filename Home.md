@@ -167,8 +167,6 @@ Two 16-bit registers track `money` and `total_points`, each capped at **65,000**
 
 Renderers generate a per-pixel on/off flag and RGB values for fish, bombs, stars, the yacht, the treasure, menus, and HUD elements. The parent controller combines these outputs using ordered conditions to determine which pixel color wins when drawings overlap. This is done through combinational selection logic, not software graphics calls.
 
-For extension guidance, exact module roles, and examples, see [[Architecture|Detailed Architecture]].
-
 ## 4. Implementation results and evaluation
 
 ### Saved Quartus compilation report
