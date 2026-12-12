@@ -6,7 +6,7 @@
 **Hardware:** DE1-SoC, Intel Cyclone V 5CSEMA5F31C6  
 **Implementation:** Verilog HDL, Intel Quartus Prime Lite, VGA 640 × 480
 
-> **Video demonstration:** [ADD ACTUAL YOUTUBE VIDEO LINK]
+> **Video demonstration:** (https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)
 
 ## 1. Problem statement and high-level description
 
