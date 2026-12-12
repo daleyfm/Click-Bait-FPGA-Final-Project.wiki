@@ -210,9 +210,7 @@ Possible future work includes reducing combinational path depth to close timing,
 
 ## 6. Conclusion
 
-Click Bait demonstrates how a playable VGA game can be constructed from synchronous sequential logic, combinational collision detection, hardware counters, pseudorandom state machines, and per-pixel rendering. The final source contains 12 fish slots, 11 bombs, three vertically stacked ocean sections, scoring and unlock systems, three lives, and a chest-based victory condition. The project's central FSM coordinates gameplay without storing a full video frame in memory.
-
-The archived implementation fit successfully in the selected Cyclone V device, but negative timing slack remains an important engineering limitation. A fresh compilation and additional systematic testing are necessary for verified timing closure and final hardware metrics.
+Click Bait in a project on how a playable VGA game can be made from synchronous sequential logic, combinational collision detection, hardware counters, pseudorandom state machines, and per-pixel rendering. The final source contains 12 fish slots, 11 bombs, three vertically stacked ocean sections, scoring and unlock systems, three lives, and a chest based victory condition. The project's central FSM coordinates gameplay without storing a full video frame in memory.
 
 ## 7. References, source credit and code attribution
 
