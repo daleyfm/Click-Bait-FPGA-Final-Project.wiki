@@ -192,8 +192,7 @@ The repository includes archived reports from an Intel Quartus Prime Lite 23.1st
 
 **YouTube demonstration:** (https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)  
 **Gameplay screenshots:**
-media/Start Screen.jpeg
-Figure 1. The Click Bait start screen
+![Figure 1. The Click Bait start screen](media/Start Screen.jpeg)
 
 These items must be captured from the actual project hardware and uploaded. We do not present simulated or invented images as hardware results. Suggested demo sequence: show reset/title screen; begin fishing; catch multiple fish; deliver and score; unlock deeper ocean; demonstrate camera scrolling and steering; show bombs and losing a life; unlock third ocean; retrieve chest and show victory; demonstrate game-over/restart behavior.
 
