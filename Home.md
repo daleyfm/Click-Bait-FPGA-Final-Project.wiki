@@ -190,9 +190,10 @@ The repository includes archived reports from an Intel Quartus Prime Lite 23.1st
 
 ### Functional demonstration and screenshots
 
-**YouTube demonstration:** [REPLACE WITH ACTUAL YOUTUBE VIDEO LINK]  
-**Board and display photographs:** [ADD ACTUAL PHOTOS]  
-**Gameplay screenshots:** [ADD START SCREEN, NORMAL FISHING, DEEP OCEAN, THIRD OCEAN, TREASURE, AND VICTORY]
+**YouTube demonstration:** (https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)  
+**Gameplay screenshots:**
+![alt](file:///C:/Users/gymna/Downloads/Click_Bait_PDFs/Start%20Screen.pdf)
+Figure 1. The Click Bait start screen
 
 These items must be captured from the actual project hardware and uploaded. We do not present simulated or invented images as hardware results. Suggested demo sequence: show reset/title screen; begin fishing; catch multiple fish; deliver and score; unlock deeper ocean; demonstrate camera scrolling and steering; show bombs and losing a life; unlock third ocean; retrieve chest and show victory; demonstrate game-over/restart behavior.
 
