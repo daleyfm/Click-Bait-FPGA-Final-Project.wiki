@@ -185,8 +185,6 @@ The repository includes archived reports from an Intel Quartus Prime Lite 23.1st
 
 **Timing limitation:** The archived TimeQuest report lists negative setup slack, including **−8.910 ns** for one slow 85 °C model. Therefore, **successful fitting does not establish timing closure**. Timing paths should be reviewed and optimized, especially complex arithmetic / rendering selections, and the design must be compiled and analyzed again before final timing claims.
 
-**Revision limitation:** `collision_detector.v` in the supplied ZIP is timestamped after the archived Quartus build. The fitter metrics are evidence for the saved compilation, **not guaranteed measurements of the precise current source revision**.
-
 ### Functional demonstration and screenshots
 
 **YouTube demonstration:** [Click Bait gameplay short](https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)
