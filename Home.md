@@ -230,4 +230,4 @@ Click Bait in a project on how a playable VGA game can be made from synchronous 
 
 ## 7. References, source credit and code attribution
 
-See [[Credits-and-Citations|Credits and Citations]] for a table of external sources, classmate contributions, third-party borrowed code, and links that identify **exact code lines**. The team must complete authorship details, add source links for genuinely borrowed portions, and disclose any assistance as required by the course. We do not invent original authors or claim a copied snippet without supporting evidence.
+See [[Credits-and-Citations|Credits and Citations]] for a table of external sources, information on third-party borrowed code, and links that identify **exact code lines**.
