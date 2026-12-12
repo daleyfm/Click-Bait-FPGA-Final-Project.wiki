@@ -220,7 +220,7 @@ The repository includes archived reports from an Intel Quartus Prime Lite 23.1st
 
 By creating the fish and bomb movement logic into their own modules early on helped us later when adding more fish and bombs in the lower levels and be able to reuse these previous modules.
 
-The world coordinate camera system enabled deeper oceans without changing the 640 × 480 VGA display mode. The final design also separates spendable money from total accumulated points, so upgrades can cost money without erasing lifetime progress.
+The world coordinate camera system was challenging to implement due to needing a movable visual screen. However, in doing so the game was able to greatly expand into deeper oceans without changing the 640 × 480 VGA display mode. The final design also separates spendable money from total accumulated points, so upgrades can cost money without erasing lifetime progress.
 
 Possible future work includes reducing combinational path depth to close timing, adding simulation testbenches for FSM transitions, filtering button bounce, examining LFSR period/statistical properties, and reducing duplicated fish-handling code.
 
