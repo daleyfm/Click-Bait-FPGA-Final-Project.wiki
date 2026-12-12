@@ -193,29 +193,28 @@ The repository includes archived reports from an Intel Quartus Prime Lite 23.1st
 
 **Gameplay screenshots:**
 
-**Start Screen:**
-
 ![Start screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Start_Screen.png)
-
-**First Level:**
+**Figure 1. Click Bait start screen**
 
 ![First ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/First%20Level.jpeg)
 
-**Second Level:**
+**Figure 2. First level/depth**
 
 ![Second ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Second%20Level.jpeg)
 
-**Third Level:**
+**Figure 3. Second level/depth**
 
 ![Third ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Third%20Level.jpeg)
 
-**Win Screen:**
+**Figure 4. Third level/depth**
 
 ![Victory screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Win%20Screen.jpeg)
 
-**Game Over Screen:**
+**Figure 5. Click Bait win screen**
 
 ![Game over screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Game%20Over%20Screen.jpeg)
+
+**Figure 7. Click Bait game over screen**
 
 ## 5. Challenges, improvements and extension opportunities
 
