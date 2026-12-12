@@ -6,7 +6,7 @@
 **Hardware:** DE1-SoC, Intel Cyclone V 5CSEMA5F31C6  
 **Implementation:** Verilog HDL, Intel Quartus Prime Lite, VGA 640 × 480
 
-> **Video demonstration:** (https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)
+> **Video demonstration:** [Click Bait gameplay short](https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)
 
 ## 1. Problem statement and high-level description
 
@@ -15,7 +15,6 @@ The goal of this project was to design a playable fishing game **directly in dig
 The design problem involves several systems operating together: precise VGA video timing, real-time player input, sequential gameplay state transitions, object movement, collision detection, randomized creature selection, scoring, and visual rendering. The system must produce a new color for every visible pixel while maintaining consistent gameplay behavior.
 
 ### Core objectives
-
 - Display a 640 × 480 VGA game scene using hardware-generated timing and RGB output.
 - Let the player move a hook vertically and horizontally using DE1-SoC pushbuttons.
 - Generate and move 12 fish with pseudorandom species selection and species dependent speeds.
@@ -30,7 +29,7 @@ An FPGA implements digital circuits from HDL descriptions. The main functions of
 
 ### VGA synchronization
 
-The board supplies a **50 MHz** reference clock. The design toggles `pixel_clk` on every 50 MHz rising edge, giving a **25 MHz** VGA pixel clock. Horizontal and vertical counters produce a 640 × 480 visible screen:
+The board supplies a **50 MHz** reference clock. The design toggles `pixel_clk` on every 50 MHz rising edge, giving a **25 MHz** VGA pixel clock. Horizontal and vertical counters produce a 640 × 480 screen:
 
 | Timing component | Horizontal (pixel clocks) | Vertical (lines) |
 |---|---:|---:|
@@ -52,24 +51,24 @@ The central FSM coordinates player actions and determines when fish can be colle
 
 ```mermaid
 flowchart TD
-    A[DE1-SoC: CLOCK_50, KEY, SW] --> B[click_bait top level]
-    B --> C[vga_controller in Verilog2.v]
-    C --> D[VGA counters and frame_tick]
-    C --> E[Central gameplay FSM]
-    D --> F[12 fish controllers and LFSR randomizers]
-    D --> G[11 bomb controllers and starfish behavior]
-    F --> H[Collision and catch status]
-    G --> H
-    E --> H
-    H --> E
-    E --> I[Score, lives, unlock flags, camera]
-    D --> J[Sprite and screen renderers]
-    F --> J
-    G --> J
-    I --> J
-    J --> K[RGB priority compositing]
-    D --> K
-    K --> L[VGA RGB, HS, VS, BLANK, CLK]
+A[DE1-SoC: CLOCK_50, KEY, SW] --> B[click_bait top level]
+B --> C[vga_controller in Verilog2.v]
+C --> D[VGA counters and frame_tick]
+C --> E[Central gameplay FSM]
+D --> F[12 fish controllers and LFSR randomizers]
+D --> G[11 bomb controllers and starfish behavior]
+F --> H[Collision and catch status]
+G --> H
+E --> H
+H --> E
+E --> I[Score, lives, unlock flags, camera]
+D --> J[Sprite and screen renderers]
+F --> J
+G --> J
+I --> J
+J --> K[RGB priority compositing]
+D --> K
+K --> L[VGA RGB, HS, VS, BLANK, CLK]
 ```
 
 The diagram groups functions by responsibility. These are **not necessarily separate Verilog modules**: the central FSM, timing counters, scoring, camera, and final RGB selection are largely implemented together inside `vga_controller` in `Verilog2.v`. Fish controllers, randomizers, collisions, bombs and many renderers are instantiated modules.
@@ -98,23 +97,23 @@ The major gameplay path is:
 
 ```mermaid
 stateDiagram-v2
-    [*] --> GAME_START
-    GAME_START --> GAME_START_RELEASE: start pressed
-    GAME_START_RELEASE --> GAME_READY: release start
-    GAME_READY --> GAME_REELING: reel button
-    GAME_REELING --> GAME_DELIVERY: reach surface
-    GAME_REELING --> GAME_BOMB_HIT: bomb collision, lives remain
-    GAME_REELING --> GAME_LAST_BLAST: final life lost
-    GAME_BOMB_HIT --> GAME_READY: reset hook to top
-    GAME_DELIVERY --> GAME_TOP: normal catch delivery
-    GAME_DELIVERY --> GAME_WIN: treasure delivered
-    GAME_WIN --> GAME_WIN_RELEASE: new key press
-    GAME_WIN_RELEASE --> GAME_TOP: release key
-    GAME_TOP --> GAME_LOWERING: lower button
-    GAME_LOWERING --> GAME_READY: reach depth limit
-    GAME_LAST_BLAST --> GAME_OVER: explosion frames expire
-    GAME_OVER --> GAME_RESTART: game-over frames expire
-    GAME_RESTART --> GAME_START: scene reset
+[*] --> GAME_START
+GAME_START --> GAME_START_RELEASE: start pressed
+GAME_START_RELEASE --> GAME_READY: release start
+GAME_READY --> GAME_REELING: reel button
+GAME_REELING --> GAME_DELIVERY: reach surface
+GAME_REELING --> GAME_BOMB_HIT: bomb collision, lives remain
+GAME_REELING --> GAME_LAST_BLAST: final life lost
+GAME_BOMB_HIT --> GAME_READY: reset hook to top
+GAME_DELIVERY --> GAME_TOP: normal catch delivery
+GAME_DELIVERY --> GAME_WIN: treasure delivered
+GAME_WIN --> GAME_WIN_RELEASE: new key press
+GAME_WIN_RELEASE --> GAME_TOP: release key
+GAME_TOP --> GAME_LOWERING: lower button
+GAME_LOWERING --> GAME_READY: reach depth limit
+GAME_LAST_BLAST --> GAME_OVER: explosion frames expire
+GAME_OVER --> GAME_RESTART: game-over frames expire
+GAME_RESTART --> GAME_START: scene reset
 ```
 
 **Ownership boundary:** the FSM controls hook motion, caught/delivered flags, treasure status, lives, score, and unlocks. Independently instantiated fish and bomb modules handle their own position updates, but do **not** replace the central gameplay FSM. Hook positions and score are updated by registers on clock edges, while geometric collisions are calculated combinationally.
@@ -190,9 +189,33 @@ The repository includes archived reports from an Intel Quartus Prime Lite 23.1st
 
 ### Functional demonstration and screenshots
 
-**YouTube demonstration:** (https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)  
+**YouTube demonstration:** [Click Bait gameplay short](https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)
+
 **Gameplay screenshots:**
-![alt](/media/Start_Screen.png)
+
+**Start Screen:**
+
+![Start screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Start_Screen.png)
+
+**First Level:**
+
+![First ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/First%20Level.jpeg)
+
+**Second Level:**
+
+![Second ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Second%20Level.jpeg)
+
+**Third Level:**
+
+![Third ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Third%20Level.jpeg)
+
+**Win Screen:**
+
+![Victory screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Win%20Screen.jpeg)
+
+**Game Over Screen:**
+
+![Game over screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Game%20Over%20Screen.jpeg)
 
 ## 5. Challenges, improvements and extension opportunities
 
