@@ -196,8 +196,6 @@ The repository includes archived reports from an Intel Quartus Prime Lite 23.1st
 
 These items must be captured from the actual project hardware and uploaded. We do not present simulated or invented images as hardware results. Suggested demo sequence: show reset/title screen; begin fishing; catch multiple fish; deliver and score; unlock deeper ocean; demonstrate camera scrolling and steering; show bombs and losing a life; unlock third ocean; retrieve chest and show victory; demonstrate game-over/restart behavior.
 
-The performance table, test scenarios and evidence checklist appear on [[Testing-and-Results|Testing and Results]].
-
 ## 5. Challenges, improvements and extension opportunities
 
 By creating the fish and bomb movement logic into their own modules early on helped us later when adding more fish and bombs in the lower levels and be able to reuse these previous modules.
