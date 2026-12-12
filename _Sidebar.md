@@ -1,4 +1,4 @@
 **Click Bait — Project Wiki**
 
-* [[Home|Final Report]]
+* [[wiki_pages/Credits-and-Citations.md]]
 * [[Credits-and-Citations|Credits and Citations]]
